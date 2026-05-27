@@ -1,0 +1,263 @@
+ *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+body{
+   display: grid;
+  place-items: center;
+  font: 15px/1.5 Arial, Helvetica,sans-serif;
+  background-color:#202029;
+  color: #ffff;
+  margin-bottom: 145px;
+  margin-top: 165px
+}
+
+
+.container{
+  width:98%;
+  margin:auto;
+  overflow:;
+  display: flex;  
+}
+
+ul{
+  margin:0;
+  padding:0;
+}
+
+.button-1{
+  height:70px;
+  background: transparent;
+  border: solid 2px;
+  border-radius: 8px;
+  padding-left: 10px;
+  padding-right:10px;
+  color:#ffffff;
+}
+
+header {
+  background:#44a4;
+  color:#ffffff;
+  min-height:55px;
+ position: fixed;
+ left: 0;
+ right: 0;
+ top: 0;
+ z-index: 100;
+ border-bottom:#218868 3px solid;
+ 
+}
+
+input {
+          width: 300px;
+          height: 38px;
+          outline: none;
+          border: 3px #606060  solid;
+          border-radius:4px;
+          background: #4444;
+          margin-top: 30px;
+          color: #ffff;
+          padding-left: 8px;
+          padding-right: 45px;
+          font-weight: 500px;
+          font-size:24px;
+   }        
+      
+ input:focus {
+       border: 3px #218868 solid;
+                
+      }   
+.input-box {
+       position: relative;
+       background: ;
+       margin-left: 25px;
+     }    
+
+.input-box i{
+      position: absolute;
+      right:10px;
+      top: 40px;
+      transform: ;
+      font-size: 20px;
+  
+}
+
+::placeholder {
+  color: #cccccc;
+  font-size: 24px;
+}
+
+header a{
+  color:#ffffff;
+  text-decoration:none;
+  text-transform: uppercase;
+  font-size:19px;
+}
+
+header li{
+  float:left;
+  display:inline;
+  padding: 0 20px 0 20px;
+}
+
+
+
+header #branding h1{
+  margin:0;
+}
+
+header nav{
+    background: ;
+    display: flex;
+    align-items: center;
+    margin-left: 12px;
+    float:right;
+    margin-top:10px;
+}
+
+header .highlight, header .active a{
+  color:#218868;
+  font-weight:bold;
+}
+
+#branding {
+  background: ;
+  margin-right: px;
+  justify-content: top;
+}
+
+
+.highlight {
+  font-size: 50px;
+  text-align: top;
+}
+
+header a:hover{
+  color:#cccccc;
+  font-weight:bold;
+}
+
+
+footer{
+  padding:20px;
+  margin-top:20px;
+  color:#ffffff;
+  background-color:#218868;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 0;
+}
+
+
+/* Media Queries 
+@media(max-width: 768px){
+  header #branding,
+  header nav,
+  header nav li,
+  #newsletter h1,
+  #newsletter form,
+  #boxes .box,
+  article#main-col,
+  aside#sidebar{
+    float:none;
+    text-align:center;
+    width:100%;
+  }@media(max-width: 768px) {input {
+    width: 167px;
+          height: 30px;
+          outline: none;
+          border: 2px #218868 solid;
+          border-radius:4px;
+          background: #4444;
+          margin-top: 0px;
+          color: #ffff;
+          padding-left: 4px;
+          padding-right: 25px;
+          font-weight: 500px;
+          font-size:14px;
+  }
+@media(max-width: 768px) {{
+  */
+  
+    
+  header {
+    padding-bottom:20px;
+  }
+
+.music-list, .music-list-msce{
+  background: linear-gradient(to right, rgb(0, 10, 0.9), #218868);
+  height: 200px;
+  width: 70%;
+  border: 2px solid rgb(0, 0, 0, 0.2);
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+  justify-content: center;
+  align-items: center;
+  padding-right: 40px;
+  padding-left: 40px;
+  box-shadow: ;
+  transition: transform 0.1s ease-in-out;
+}
+::selection {
+background: magenta;
+}
+.msce {
+  display: grid;
+  place-items: center;
+}
+
+.music-list a i {
+  font-size: 60px;
+  color: green;
+}
+
+.English {background: ;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 10px 12px;
+  border-radius: 7px;
+  margin-top: -20px;
+  height: 350px;
+  width: 70%px;
+
+}
+.secondary {
+  background: linear-gradient(to right, red, black);
+  display: flex;
+  flex: 1fr;
+}
+
+.pdf {
+  background: linear-gradient(to right, #218868, rgb(0, 10, 0.9));
+  border: 2px solid #606060;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+a {
+  color: #dddddd;
+  text-decoration: none;
+}
+Grammar {
+  padding: 0;
+  margin-bottom: 0;
+  
+}
+
+
+/* Makes the element 20% bigger when clicked */
+/*.musi:active {
+  transform: scale(1.2); 
+}*/
+
+/* Makes the element 20% smaller when clicked */
+.music-list:active {
+  transform: scale(0.8);
+}
